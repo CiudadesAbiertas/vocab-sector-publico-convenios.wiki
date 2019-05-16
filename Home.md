@@ -1,5 +1,6 @@
 ## Wiki del vocabulario de Convenios
 
-# sector-publico-convenios
-Este vocabulario está siendo desarrollado en el contexto de la actuación sobre datos abiertos del proyecto [Plataforma de Gobierno Abierto, Colaborativa e Interoperable](http://www.red.es/redes/es/que-hacemos/ciudades-inteligentes/proyectos-en-ciudades), de la [II Convocatoria de Ciudades Inteligentes](https://perfilcontratante.red.es/perfilcontratante/busqueda/DetalleLicitacionesDefault.action?idLicitacion=6707&visualizar=0) del [Ministerio de Economía](http://www.mineco.gob.es/) y Empresa lanzada a través de la [Entidad Pública Empresarial Red.es](http://www.red.es/) adscrita a la [Secretaría de Estado de Avance Digital de dicho Ministerio](http://www.mineco.gob.es/portal/site/mineco/avancedigital).
+Dentro de la actuación sobre datos abiertos del proyecto "Plataforma de Gobierno Abierto, Colaborativa e Interoperable" se ha desplegado este espacio de trabajo con la finalidad de exponer el trabajo realizado durante todas las etapas involucradas en el desarrollo del vocabulario.
+
+Las decisiones que se tomen en cuanto al desarrollo de este vocabulario serán consensuadas dentro del Grupo de Trabajo conformado por los miembros de los ayuntamientos de las ciudades involucradas en el proyecto. Sin embargo, se tendrá en cuenta el feedback que sea proporcionado por aquellos interesados en colaborar en este desarrollo.
 
