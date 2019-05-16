@@ -1,5 +1,5 @@
 ### Descripción
-La ciudadanía requiere acceder a la información detallada de convenios suscritos con organismos que están relacionados a su entorno personal. Este entorno puede incluir por ejemplo organismos que están vinculados al distrito o barrio donde habita, organismos que dan soporte en el área de salud y educación, entre otros. La ciudadanía puede requerir el número y cuantía de convenios activos y finalizados.
+La ciudadanía requiere acceder a la información detallada de convenios suscritos con organismos que están relacionados a su entorno personal. Este entorno puede incluir por ejemplo organismos que están vinculados al distrito o barrio donde habita, organismos que dan soporte en el área de salud y educación, entre otros. La ciudadanía puede requerir también el número y cuantía de convenios activos y finalizados.
 Un organismo puede estar interesado tanto en la información detallada como consolidada de organismos afines que han suscrito convenios con el ayuntamiento.
 
 ### Actores
