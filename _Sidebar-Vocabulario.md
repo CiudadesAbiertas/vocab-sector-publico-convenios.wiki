@@ -1,6 +1,6 @@
 ##  Especificación
 
-### Casos de Uso
+### Casos de Uso e Historias de Usuario
 * [Caso de Uso 1: Periodismo de datos](https://github.com/CiudadesAbiertas/vocab-sector-publico-agenda-municipal/wiki/Caso-de-uso-1:--Periodismo-de-datos)
 
 * [Caso de Uso 2: Rendición de cuentas](https://github.com/CiudadesAbiertas/vocab-sector-publico-agenda-municipal/wiki/Caso-de-uso-2:--Rendición-de-cuentas)
