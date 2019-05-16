@@ -2,4 +2,5 @@ En esta sección se recopilan las Historias de Usuario generadas a partir de los
 
 Id | Caso de Uso | Historia de Usuario
 -- | :------------: | --
-HU1 | 1 | 
+HU1 | 1 | Como periodista requiero conocer los convenios activos y finalizados que tiene el ayuntamiento y su cuantía. Para un convenio específico requiero conocer sus características, es decir los campos mínimos: identificador, fecha de suscripción, organismo, título/objeto, partes firmantes, duración (fecha de inicio y fecha de fin), obligados a las prestaciones, obligaciones económicas derivadas. Además, requiero conocer las características de la prórroga si existe. Para una prórroga requiero conocer el convenio al que corresponde.
+HU1 | 1 | Como periodista requiero conocer los convenios por sectores como por ejemplo acción social, promoción al deporte, entre otros, o por área de gobierno, por ejemplo, área de desarrollo urbano sostenible. Requiero conocer cuánto dinero del presupuesto se destina a estos convenios. 
