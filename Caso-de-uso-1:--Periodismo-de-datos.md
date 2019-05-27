@@ -1,5 +1,5 @@
 ### Descripción
-Un Periodista u organismo que trabaja para la transparencia puede querer recabar y analizar datos acerca de los convenios con o sin coste económico suscritos por los ayuntamientos con organismos para transmitir la información a la audiencia de forma comprensible a través de artículos, infografías o visualizaciones, entre otros. En particular, este caso de uso hace referencia al acceso tanto a los detalles como a la información consolidada de los convenios activos y finalizados.
+Un Periodista u organismo que trabaja para la transparencia puede querer recabar y analizar datos acerca de los convenios con o sin coste económico suscritos por los ayuntamientos con organismos, para transmitir la información a la audiencia de forma comprensible a través de artículos, infografías o visualizaciones, entre otros. En particular, este caso de uso hace referencia al acceso tanto a los detalles como a la información consolidada de los convenios activos y finalizados.
 
 ### Actores
 Periodista, Organismo a favor de la transparencia
